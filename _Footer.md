@@ -1,1 +1,1 @@
-_- Wiki content made by help of IA._
+_- Wiki content made by AI analysis of notes and sources._
