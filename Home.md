@@ -12,4 +12,4 @@ This script modifies the appropriate Windows registry settings to show or hide e
 
 ### Pages :
 - [Extensions](./Extensions)
-- [Registry editions]()
+- [Registry editing](./Registry-editing)
