@@ -115,6 +115,7 @@ HKEY_CLASSES_ROOT\SettingContent
 **ShowHiddenExtensions-extended.bat** additionally attempts to process several CLSID-based entries.
 
 | Extension | Registry class | Description |
+|:--:|:--|:--:|
 | .mydocs | CLSID\{ECF03A32-103D-11d2-854D-006008059367} | My Documents drop target |
 | .ZFSendToTarget | CLSID\{888DCA60-FC0A-11CF-8F0F-00C04FD7D062} | Compressed Folder SendTo target |
 | .MAPIMail | CLSID\{9E56BE60-C50F-11CF-9A2C-00A0C90A90CE} | Mail service |
